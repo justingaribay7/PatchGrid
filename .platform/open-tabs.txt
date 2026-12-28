@@ -1,0 +1,5 @@
+#v2
+2
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/PatchGrid-Repo/setting.gradle.kts	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/PatchGrid-Repo/build.gradle.kts	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/PatchGrid-Repo/main/java/MainActivity.kt	0	0	text
